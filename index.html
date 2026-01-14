@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./style.css">
+  <title>Olcha.uz</title>
+</head>
+
+<body class="bg-white text-black">
+  <header>
+    <nav class="bg-red-600 ">
+      <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16 text-white text-sm">
+
+        <div class="flex items-center gap-3">
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            0% Muddatli to'lov
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Chegirmalar
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Yutuqli o'yinlar
+          </button>
+          <a href="#" class="hover:underline">
+            Sayt xaritasi
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-sm">+998 (71) 202 202 1</span>
+
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            olcha da soting
+          </button>
+
+          <div class="flex gap-2 border-l border-r px-3 text-sm">
+            <button class="hover:underline">Ўз</button>
+            <button class="hover:underline">Oz</button>
+            <button class="hover:underline">Рус</button>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+    <nav id="mainNav" class=" bg-white">
+      <nav class=" mt-4 mb-4 max-w-7xl mx-auto px-4 relatives ">
+        <div class="flex items-center justify-between">
+
+          <div class="flex items-center gap-[20px] ">
+            <a href="./index.html">
+              <img
+                class="w-[130px] transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer"
+                src="https://olcha.uz/_nuxt/plus.lRzD4Jf7.png" alt="Olcha logo">
+            </a>
+
+            <button id="catalogBtn"
+              class="catalog-btn border-2 rounded-lg p-2 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+              <img id="arrow" class="w-[104px] transition-transform duration-300"
+                src="./img.imoil/Screenshot 2025-12-28 122737.png" alt="Katalog">
+            </button>
+
+
+          </div>
+
+          <button class="flex items-center bg-gray-100 w-[680px] h-[50px] rounded-lg">
+            <input id="ssearchgyol" class="ml-4 flex-1 text-sm bg-transparent outline-none"
+              placeholder="Katalog bo‘yicha qidirish" type="text" />
+            <div
+              class="transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+              <img class="w-[26px] h-[26px]" src="./img.imoil/search (1).png" alt="Search">
+            </div>
+          </button>
+          <div id="searchnieshigi"
+            class="poiskcha hidden absolute top-0  left-0 z-50 mx-auto w-[100%] h-[5000px] bg-white overflow-hidden">
+            <div class=" max-w-7xl mx-auto p-4  justify-center items-center text-[30px] flex flex-col ">
+              <div class="flex justify-center items-center border-b border-gray-500 w-[990px] ">
+                <input id="bigSearchInput" class="w-[990px] p-6 outline-none focus:outline-none focus:ring-0"
+                  type="text" placeholder="    Поиск..." />
+
+                <div class="flex justify-center items-center gap-2">
+                  <button>
+                    <div
+                      class="transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+                      <img class="w-[26px] h-[26px]" src="./img.imoil/search (1).png" alt="Search">
+                    </div>
+                  </button>
+                  <img id="ikscha"
+                    class="w-[30px] transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer"
+                    src="./abu70.img/close.png" alt="">
+                </div>
+              </div>
+              <h1 class="flex justify-start mr-[700px] pt-8 font-medium  text-[30px]">Популярные товары</h1>
+              <div id="poiskdagicardlar" class=" flex flex-wrap justify-center items-center gap-4 pt-6">
+                <div class="flex justify-center items-center gap-4">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-5 text-xs">
+            <div class="flex items-center justify-center gap-3">
+              <a href="./urish,yoqalashish.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/stats.png" alt="">
+                <span>Taqqoslash</span>
+              </a>
+
+              <a href="./sevimlilar.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/heart-svgrepo-com.svg" alt="">
+                <span>Sevimlilar</span>
+              </a>
+
+              <a href="./korzinka.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/cart-shopping-svgrepo-com.svg" alt="">
+                <span>Savatcha</span>
+              </a>
+
+              <a href="#" id="openAuth"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/user-alt-1-svgrepo-com.svg" alt="" />
+                <span>Kirish</span>
+              </a>
+
+            </div>
+            <div class="modal-overlay" id="authModal">
+              <div class="auth-wrapper">
+                <span class="close-modal" id="closeAuth"></span>
+                <div class="background-shape"></div>
+                <div class="secondary-shape"></div>
+                <div class="credentials-panel signin">
+                  <button type="button" class="login-btn">Login</button>
+                  <form>
+                    <div class="field-wrapper slide-element">
+                      <input type="text" required />
+                      <label>Your Number</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                    <button type="button" class="send-code-btn">Telegramga kod yuborish</button>
+                    <div class="field-wrapper slide-element">
+                      <input type="password" required />
+                      <label>Password</label>
+                      <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <button type="button" class="submit-button slide-element">Login</button>
+                    <div class="switch-link slide-element">
+                      <p>
+                        Don't have an account?<br>
+                        <a href="#" class="register-trigger">Sign Up</a>
+                      </p>
+                    </div>
+                  </form>
+                </div>
+                <div class="credentials-panel signup">
+                  <h2 class="slide-element">Register</h2>
+
+                  <form>
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="reguser" required />
+                      <label>Username</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="regusername" required />
+                      <label>Surname</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="regnumber" required />
+                      <label>Your Number</label>
+                      <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <button type="button" class="submit-button slide-element">Register</button>
+
+                    <div class="switch-link slide-element">
+                      <p>
+                        Already have an account?<br>
+                        <a href="#" class="login-trigger">Sign In</a>
+                      </p>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+      </nav>
+    </nav>
+    <nav class="max-w-7xl mx-auto p-4">
+      <div class=" flex justify-around items-center gap-4">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper ">
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/UrNQWKtTPBRsLAfk6zpIk33lHLUecLc3LTDelRO0YHV4KbDew1D2mtgfoOMV.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/X1BdyAedZfOzyXip2u8u0FfspT6ZQzS3Arif7TsRmt6T2NbK2PEZR3B8KBa5.png"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/FU2aYv5pcFIprSJvtchUpDc2RSzhFJC4aqJifkNj0uQG1xmVCkTKgJmuZKIH.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/cEHdOebUGwqthAmCDuFczh1tUlyEsqV0LotVNtwjaNIUEOxWTHK3ShaVnmqX.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/oNNjhDUhfuKVxH7vYiOy9gR5bIGN6sNPdK7rzRTM6MyvmqZIIGhg1Cn72nbr.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-25/lIjzFI0MqSMmLXzDMBLsINkcCsW4HhKHzhaxZendZPBAeBs0NPeR2ZvgWdKc.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-16/VXMBHR5yjB7YIaHJUxncRp3J95jrz1grPaXf8gbiBcUeWJZQBPhf1iKeBmCN.jpg"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/X1BdyAedZfOzyXip2u8u0FfspT6ZQzS3Arif7TsRmt6T2NbK2PEZR3B8KBa5.png"
+                alt=""></div>
+            <div class="swiper-slide rounded-lg !w-[1000px] overflow-hidden"><img
+                src="https://olcha.uz/image/original/sliders/ru/cdn_1/2025-12-18/UrNQWKtTPBRsLAfk6zpIk33lHLUecLc3LTDelRO0YHV4KbDew1D2mtgfoOMV.jpg"
+                alt=""></div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+        <div class="w-[430px] h-[320px] bg-white border-[3px] border-red-600 rounded-2xl p-4">
+          <div class="flex items-center justify-between">
+            <h2 class="text-lg font-bold">Товар дня</h2>
+            <div class="flex gap-1">
+              <span class="min-w-[32px] text-center px-2 py-1 text-sm border border-gray-300 rounded-md"
+                data-count="100">10</span>
+              <span class="min-w-[32px] text-center px-2 py-1 text-sm border border-gray-300 rounded-md"
+                data-count="201">21</span>
+              <span class="min-w-[32px] text-center px-2 py-1 text-sm border border-gray-300 rounded-md"
+                data-count="500">50</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper swipe mySwipe max-w-7xl mx-auto">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/B1NA6mAiwsmrVapt6VbrdvPPIllRV2EnjtNEuUvSPhHoZ2beOWGv616dhaKj.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/n4H7uKvN0pFwsYXSs66rsdUdHxGiRCWn8JVt9O0Qt1ecNl1fOEDJ7j0BHj81.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/K83YTs4SqPeI3Ohx1lN0bDnbiV1Z9EnwZHMr2HsjIlDhmT48cBgn4C0Ve9Br.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/yfGs0HUuX5wKnXwPbOyEswpZFzzGhmHdpptTriBTKm01HUxMqTBEg1QA2CQr.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/eCJj0q3ixqzqS3xvZhnMSQnYC1SLTnLB475I5l5ltz6rxi9rUmYauATe5Pa6.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/D1UNIE2gMBYHkx9XQl452O6I2jtQOpD4kvhOWQCtr9fuPliQWVSAkN9YXjiQ.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/Lio8FefcAG352o0hPeqHDkd7TVlr2NQ4ljQAQziRlTjWOz08RiB1fncFbe2D.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/xrGNIS4zILNfb5qMXC0nvDLo09QuwdrdXYEKqn7UOEI9PndrjYR1BNX6CQbA.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/ZiWkDeTfCnCNHDWZnu0xXtxwkZ6Qe3embHveXzJVRXfdnaJB5sRsnJiU22vS.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="#" class="group block p-3 rounded-xl overflow-hidden
+               transition-all duration-150 ease-out
+               ">
+
+              <img
+                src="https://olcha.uz/image/128x128/category/cdn_1/2024-05-28/e6S4NLdIceYAv1zDvwHPVHFWSEMMgUxMwbOjThhsguSxVUKTY6yKbXvwOJ6M.png"
+                class="mx-auto transition-transform duration-150 ease-out
+                 group-hover:scale-110">
+            </a>
+          </div>
+
+        </div>
+      </div>
+      <div class="py-6 transition-transform duration-150 ease-out hover:scale-105">
+        <img
+          src="https://olcha.uz/image/original/homePage/cdn_1/2025-07-19/kxxCcIpM00gQCbkDch2ldRDcaGex8C5CfWWEQRg1V2VyvC9fKK6lfWwstBbu.jpg"
+          alt="">
+      </div>
+      <div class="bg-red-600 rounded-xl w-full flex justify-start items-center gap-4 p-2">
+        <div class=" flex flex-col justify-start items-center gap-4">
+          <div class="bg-white flex justify-center rounded-md p-3">
+            <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-30/mPjqSjcLBkwRMuiEuSggiiPp6LEY3CPFGGlxXyGWvZRCPOtcw7IPHOVFvHG4.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch">
+              <p class="font-bold">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-bold">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-bold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-white flex justify-center rounded-md p-3">
+            <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2025-07-30/mPjqSjcLBkwRMuiEuSggiiPp6LEY3CPFGGlxXyGWvZRCPOtcw7IPHOVFvHG4.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch">
+              <p class="font-bold">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-bold">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-bold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center items-center gap-4">
+          <div class="bg-white flex flex-col justify-center rounded-md p-4">
+            <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-09-05/ET18UK96Uz4hpSuE9xUIQoKTcoVeT9dXqkTcdOROl4dWqlJhRi3bGhmbpD1K.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+              <p class="font-bold">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-bold">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-bold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+              <div class="flex justify-start items-center gap-2">
+                <button
+                  class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <circle cx="10.07" cy="20.59" r="1.91" />
+                    <circle cx="18.66" cy="20.59" r="1.91" />
+                    <path
+                      d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                    <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                  </svg>
+                </button>
+                <button
+                  class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                  Korzinkaga
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white flex flex-col justify-center rounded-md p-4">
+            <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-09-05/ET18UK96Uz4hpSuE9xUIQoKTcoVeT9dXqkTcdOROl4dWqlJhRi3bGhmbpD1K.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+              <p class="font-bold">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-bold">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-bold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+              <div class="flex justify-start items-center gap-2">
+                <button
+                  class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <circle cx="10.07" cy="20.59" r="1.91" />
+                    <circle cx="18.66" cy="20.59" r="1.91" />
+                    <path
+                      d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                    <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                  </svg>
+                </button>
+                <button
+                  class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                  Korzinkaga
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white flex flex-col justify-center rounded-md p-4">
+            <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-09-05/ET18UK96Uz4hpSuE9xUIQoKTcoVeT9dXqkTcdOROl4dWqlJhRi3bGhmbpD1K.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+              <p class="font-bold">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-bold">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-bold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+              <div class="flex justify-start items-center gap-2">
+                <button
+                  class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                    <circle cx="10.07" cy="20.59" r="1.91" />
+                    <circle cx="18.66" cy="20.59" r="1.91" />
+                    <path
+                      d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                    <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                  </svg>
+                </button>
+                <button
+                  class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                  Korzinkaga
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <section id="catalogPanel" class="catalog hidden ">
+    <div class="catalog-inner !h-[1000px]">
+      <div class="catalog-left flex justify-center ">
+        <div>
+          <button id="marketToggle" class="market-btn text-red-600 flex justify-center items-center gap-6">
+            <span class="market-title">
+              <img src="https://olcha.uz/eco-products/eco-products-logo.svg" class="w-6 h-6" />
+              Olcha Market
+            </span>
+          </button>
+          <ul id="marketList" class="market-list hidden">
+            <li>
+              <img src="https://olcha.uz/eco-products/nasiya-logo.svg" />
+              <a href="https://olchanasiya.uz/ru">Olcha Nasiya</a>
+            </li>
+            <li>
+              <img src="https://olcha.uz/eco-products/invest-logo.svg" />
+              <a href="https://olchainvest.uz/">Olcha Invest</a>
+            </li>
+            <li>
+              <img src="https://olcha.uz/eco-products/pay-logo.svg" />
+              <a href="https://erp.olcha.uz/">Olcha ERP</a>
+            </li>
+            <li>
+              <img class="w-[40px]" src="https://olcha.uz/eco-products/b2b-logo.svg" alt="">
+             <a href="https://b2b.olcha.uz/ru">olcha b2b</a>
+            </li>
+          </ul>
+          <ul class="category-list flex flex-col gap-2">
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Noutbuklar">Noutbuklar</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Smartfonlar">Smartfonlar</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Maishiy">Maishiy texnika</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Sport">Sport tovarlari</li>
+          </ul>
+        </div>
+
+        <!-- O'ng panel -->
+        <div class="absolute left-[30%] w-[300px]">
+          <div id="Noutbuklar" class="relative catalog-right hidden  gap-4">
+            <div class="col">
+              <h4>Noutbuklar</h4>
+              <p>Apple</p>
+              <p>Lenovo</p>
+              <p>Asus</p>
+              <p>Acer</p>
+            </div>
+            <div class="col">
+              <h4>Komponentlar</h4>
+              <p>SSD</p>
+              <p>HDD</p>
+              <p>RAM</p>
+            </div>
+            <div class="col">
+              <h4>Aksessuarlar</h4>
+              <p>Sichqoncha</p>
+              <p>Klaviatura</p>
+            </div>
+          </div>
+          <div id="Smartfonlar" class=" relative catalog-right hidden  gap-4">
+            <div class="col">
+              <h4>Smartfonlar</h4>
+              <p>Samsung</p>
+              <p>Apple</p>
+              <p>Xiaomi</p>
+            </div>
+            <div class="col">
+              <h4>Smartfonlar</h4>
+              <p>Samsung</p>
+              <p>Apple</p>
+              <p>Huawei</p>
+              <p>Honor</p>
+              <p>Xiaomi</p>
+              <p>Novey</p>
+              <p>Tecno</p>
+              <p>Redmi</p>
+              <p>Tecno Mobile</p>
+            </div>
+            <div class="col">
+              <h4>Smartfon va gadjet aksessuarlari</h4>
+              <p>Power bank</p>
+              <p>Naushniklar</p>
+              <p>Kabel</p>
+              <p>Qopqoq va himoya shishalari</p>
+              <p>Zaryadlovchi qurilmalar</p>
+              <p>Xotira kartalari</p>
+              <p>Spiker</p>
+              <p>Selfie tayoq</p>
+              <p>Boshqa aksessuarlar va gadjetlar</p>
+              <p>Telefon va gadjetlar uchun batareya va akkumulyatorlar</p>
+              <p>Smartfon va planshetlar uchun stol usti tutqichlari</p>
+            </div>
+          </div>
+          <div id="Maishiy" class="relative catalog-right hidden gap-4  flex-wrap">
+
+            <div class="col">
+              <h4>Стиральные машины</h4>
+              <p>Samsung</p>
+              <p>LG</p>
+              <p>Avalon</p>
+              <p>Shivaki</p>
+              <p>Ziffler</p>
+              <p>Immer</p>
+              <p>Artel</p>
+              <p>Beko</p>
+              <p>Premier</p>
+              <p>Rulls</p>
+              <p>Moonx</p>
+              <p>Hisense</p>
+              <p>Midea</p>
+              <p>TCL</p>
+              <p>Candy</p>
+              <p>Loretto</p>
+              <p>Daewoo</p>
+            </div>
+
+            <div class="col">
+              <h4>Пылесосы для дома</h4>
+              <p>Samsung</p>
+              <p>Artel</p>
+              <p>LG</p>
+              <p>Xiaomi</p>
+              <p>Shivaki</p>
+              <p>Dyson</p>
+              <p>Panasonic</p>
+              <p>Deerma</p>
+              <p>Ardesto</p>
+              <p>Roborock</p>
+              <p>Philips</p>
+              <p>Dreame</p>
+              <p>Bissell</p>
+              <p>Loretto</p>
+              <p>Karcher</p>
+              <p>Ziffler</p>
+              <p>Rulls</p>
+              <p>Premier</p>
+            </div>
+
+            <div class="col">
+              <h4>Климатическая техника</h4>
+              <p>Увлажнители воздуха</p>
+              <p>Кондиционеры и сплит-системы</p>
+              <p>Обогреватели и камины</p>
+              <p>Вентиляторы для дома</p>
+              <p>Очистители воздуха для дома</p>
+              <p>Тепловентиляторы для дома</p>
+              <p>Ароматизаторы и Диффузоры</p>
+            </div>
+
+            <div class="col">
+              <h4>Техника для ухода за одеждой</h4>
+              <p>Утюги для дома</p>
+              <p>Отпариватели для одежды</p>
+              <p>Парогенераторы для одежды</p>
+              <p>Швейное оборудование</p>
+              <p>Швейные машинки</p>
+              <p>Оверлок</p>
+              <p>Распошивальные машины</p>
+            </div>
+
+            <div class="col">
+              <h4>Минимойки и водонагреватели</h4>
+              <p>Минимойки для дома</p>
+              <p>Водяные напорные насосы</p>
+              <p>Пароочистители</p>
+              <p>Пылесосы</p>
+              <p>Аппараты высокого давления</p>
+              <p>Паровые утюги</p>
+              <p>Водонагреватели</p>
+              <p>Shivaki</p>
+              <p>EcoPower</p>
+              <p>Bestherm</p>
+              <p>Rulls</p>
+              <p>Ziffler</p>
+            </div>
+
+            <div class="col">
+              <h4>Витринный холодильник</h4>
+              <p>Ugur</p>
+              <p>Artel</p>
+              <p>Shivaki</p>
+              <p>Hisense</p>
+              <p>Haier</p>
+              <p>Immer</p>
+              <p>LVNI</p>
+              <p>Ziffler</p>
+              <p>Rulls</p>
+            </div>
+
+            <div class="col">
+              <h4>Аксессуары для бытовой техники</h4>
+              <p>Xiaomi</p>
+              <p>Philips</p>
+              <p>LIFAair</p>
+              <p>Кулер воды</p>
+              <p>Rulls</p>
+              <p>Immer</p>
+              <p>Hisense</p>
+              <p>Lamo</p>
+              <p>Ziffler</p>
+              <p>Premier</p>
+            </div>
+
+          </div>
+          <div id="Sport" class="relative catalog-right hidden gap-4  flex-wrap">
+
+            <div class="col">
+              <h4>Спорт и развлечения</h4>
+              <p>Велосипеды и скутеры</p>
+              <p>Роликовые коньки, скейты и самокаты</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для футбола</h4>
+              <p>Футбольная форма</p>
+              <p>Футбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для баскетбола</h4>
+              <p>Баскетбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для тенниса</h4>
+              <p>PowerGym</p>
+              <p>Loki</p>
+              <p>Grand fitness</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для единоборств</h4>
+              <p>PowerGym</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для плавания</h4>
+              <p>Оборудование для спорта</p>
+              <p>Гантели</p>
+              <p>Беговые дорожки</p>
+              <p>Велотренажеры</p>
+              <p>Скамьи</p>
+              <p>Силовые тренажеры</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивное питание</h4>
+              <p>Аминокислоты</p>
+              <p>БЦАА</p>
+              <p>Витамины и минералы</p>
+              <p>Гейнеры</p>
+              <p>Для суставов и связок</p>
+              <p>Жиросжигатели</p>
+              <p>Креатин</p>
+              <p>Повышение тестостерона</p>
+              <p>Протеины</p>
+              <p>Энергетики</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивные аксессуары</h4>
+              <p>Sportovar.uz</p>
+              <p>PowerGym</p>
+              <p>Rizesport</p>
+              <p>General Fitness</p>
+              <p>Vesena</p>
+              <p>Speedo</p>
+              <p>Xiaomi</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для волейбола</h4>
+              <p>Волейбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Настольные игры</h4>
+              <p>Шахматы</p>
+              <p>Аксессуары для настольных игр</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивные игры и фитнес</h4>
+              <p>Фитнес и бодибилдинг</p>
+            </div>
+
+            <div class="col">
+              <h4>Охота и рыбалка</h4>
+              <p>Удочки для рыбалки</p>
+              <p>Аксессуары для рыбалки</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <main>
+    <!-- cardlaim uchun joyni boshlanishi -->
+    <section class="max-w-7xl mx-auto ">
+      <div class="cardlarim">
+      </div>
+      <div id="cartModal" class="fixed inset-0 bg-black/50 hidden  items-center justify-center z-50">
+        <div class="bg-white p-6 rounded-lg w-[900px]">
+          <button id="closeModal" class="mb-4 text-red-500">Yopish</button>
+          <div id="cartItems"></div>
+        </div>
+      </div>
+
+
+
+
+
+    </section>
+    <!-- cardlaim uchun joyni tugashi -->
+    <!-- kota  banerlar uchun joyim boshlani -->
+    <section class="max-w-7xl mx-auto pb-[70px]">
+      <div class="flex justify-center gap-5 items-start ">
+        <img class="w-[67%] h-[700px]"
+          src="https://olcha.uz/image/original/homePage/cdn_1/2024-06-21/yotr1FzMpoaa6nQ4DPpcXboD8v063uViSWkEgVw5Hmvgd2tFfAhGOHGwlvSj.jpg"
+          alt="">
+        <div class="flex flex-wrap">
+          <div class="bg-white flex flex-col  justify-center rounded-md  w-[200px]">
+            <button class="heart-btn group bg-white relative top-6 left-[80%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/fJUCbjhIo15C5srsC1cWoTcWqPcpSCjtHodfP6MSA7NT8DDE24EsJZRo6Naf.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-2">
+              <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-medium">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-medium text-center px-1 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-white flex flex-col  justify-center rounded-md  w-[200px]">
+            <button class="heart-btn group bg-white relative top-6 left-[80%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2024-06-07/tqGChmLwX0hSVWVgVE9w74jCJgOuFRwgDQ0FXQLMA1mWoJhRi1zG9iOlaKtG.JPG"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-2">
+              <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-medium">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-medium text-center px-1 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-white flex flex-col  justify-center rounded-md  w-[200px]">
+            <button class="heart-btn group bg-white relative top-6 left-[80%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+              <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                <path
+                  d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+              </svg>
+            </button>
+
+            <img
+              src="https://olcha.uz/image/220x220/products/VyPgqUqD96sheF0OHYCf3rk14n9rMUyBrMaG9zFreCRAepW4k78ktVxIbd8f.jpg"
+              alt="">
+            <div class="flex flex-col justify-around items-stretch gap-2">
+              <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+              <div class="flex flex-col justify-center items-start">
+                <span class="text-red-600 font-medium">11 186 010 сум</span>
+                <span class="bg-yellow-500 font-medium text-center px-1 rounded-lg"> 1 316 000 сум x 12 mec</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-gray-300 pt-[70px]">
+      <!-- aiponlarnilani konteyniri tegilmasin kozini kotaro och -->
+      <div class="max-w-7xl mx-auto p-3">
+        <div class="flex justify-between items-center">
+          <h1 class="text-[40px] font-medium">Техника Apple</h1>
+          <p><a href="">посмотреть все ></a></p>
+        </div>
+        <div class="flex justify-center items-start gap-2">
+          <div class=" flex flex-col justify-center gap-2 items-start">
+            <div class="bg-white flex flex-col justify-center rounded-xl p-4 w-[350px] h-[555px]  ">
+              <button class="heart-btn group bg-white relative bottom-[80%] left-[90%]
+         w-[32px] h-[32px] rounded-full
+         flex items-center justify-center
+         transition-all duration-150 ease-out
+         hover:bg-red-50">
+
+                <svg class="heart-icon w-[30px] h-[30px]
+           transition-all duration-150
+           group-hover:fill-red-500
+           group-hover:stroke-red-500" viewBox="0 0 24 24" fill="none" stroke="gray" stroke-width="1.2">
+
+                  <path
+                    d="M12 6C10.2 3.9 7.2 3.3 4.9 5.2C2.6 7.1 2.3 10.3 4.1 12.6C5.6 14.5 10.1 18.4 11.5 19.7C11.9 20 12.1 20 12.5 19.7C13.9 18.4 18.4 14.5 19.9 12.6C21.6 10.3 21.3 7.1 19 5.2C16.8 3.3 13.8 3.9 12 6Z" />
+                </svg>
+              </button>
+
+              <img
+                src="https://olcha.uz/image/220x220/products/oeOsArYZhSFQeIFhNzxJpcrKS6IIfgYx8UAor7Qk51Y9xjkUY3t8zJdu29ve.jpg"
+                alt="">
+              <div class="flex flex-col justify-around items-stretch gap-6 ">
+                <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+                <div class="flex flex-col justify-center items-start">
+                  <span class=" font-medium">11 186 010 сум</span>
+                  <span class="bg-yellow-500 font-semibold text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+                </div>
+                <div class="flex justify-start items-center gap-2">
+                  <button
+                    class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="1.2">
+                      <circle cx="10.07" cy="20.59" r="1.91" />
+                      <circle cx="18.66" cy="20.59" r="1.91" />
+                      <path
+                        d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                      <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                    </svg>
+                  </button>
+                  <button
+                    class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                    Korzinkaga
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white flex gap-4  rounded-xl shadow-md max-w-[350px] px-6 py-2 pb-15">
+
+              <div class="relative w-[120px] h-[120px] flex-shrink-0">
+                <img
+                  src="https://olcha.uz/image/220x220/products/2022-12-20/smart-chasy-apple-watch-ultra-183720-0.jpeg"
+                  alt="" class="w-full h-full object-contain rounded-lg">
+              </div>
+
+              <div class="flex flex-col justify-between flex-1">
+                <p class="font-medium text-sm">
+                  Смарт-часы Apple Watch <br> Ultra
+                </p>
+                <div class="flex flex-col gap-2">
+                  <span class="font-bold text-lg">12 505 000 сум</span>
+                  <span class="bg-yellow-500 font-medium text-center p-1 rounded-lg text-sm">
+                    1 465 000 сум / 12 мес.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center items-center gap-2">
+            <div class="flex flex-col">
+              <div class="flex justify-center items-center gap-4">
+                <video controls class="w-[445px] rounded-lg shadow-lg ">
+                  <source src="./video/476bc942-4982-4e99-add7-ab663b1ac2b6.mp4" type="video/mp4">
+                </video>
+                <div class="bg-white flex justify-center  items-center rounded-md p-3 w-[445px] h-[250px] gap-2">
+                  <img class="w-[150px] h-[150px]"
+                    src="https://olcha.uz/image/220x220/products/supplier/stores/1/2023-05-20/N6u7M5ch87s5PkARnrTiwVeEo87y5hoxmsuCIBhlP2yAJr7QQ1Huse3gPffx.jpg"
+                    alt="">
+                  <div class="flex flex-col justify-around items-stretch gap-[80px]">
+                    <p class="font-medium">Magic Keyboard Russian 12.9-inch 2021 Белый</p>
+                    <div class="flex flex-col justify-center items-start">
+                      <span class=" font-medium">7 392 841 сум</span>
+                      <span class="bg-yellow-500 font-medium text-center p-2 rounded-lg">866 000 сум / 12 мес.</span>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <div class="flex  justify-center gap-3 pt-4">
+                <div class="bg-white flex flex-col justify-center rounded-md p-4">
+                  <img
+                    src="https://olcha.uz/image/220x220/products/2021-10-28/besprovodnye-naushniki-apple-airpods-3-26384-0.jpeg"
+                    alt="">
+                  <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+                    <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+                    <div class="flex flex-col justify-center items-start">
+                      <span class=" font-medium">11 186 010 сум</span>
+                      <span class="bg-yellow-500 font-medium text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+                    </div>
+                    <div class="flex justify-start items-center gap-2">
+                      <button
+                        class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="1.2">
+                          <circle cx="10.07" cy="20.59" r="1.91" />
+                          <circle cx="18.66" cy="20.59" r="1.91" />
+                          <path
+                            d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                          <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                        </svg>
+                      </button>
+                      <button
+                        class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                        Korzinkaga
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-white flex flex-col justify-center rounded-md p-3">
+
+                  <img
+                    src="https://olcha.uz/image/220x220/products/2022-06-14/besprovodnye-naushniki-apple-airpods-max-white-58621-0.jpeg"
+                    alt="">
+                  <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+                    <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+                    <div class="flex flex-col justify-center items-start">
+                      <span class=" font-medium">11 186 010 сум</span>
+                      <span class="bg-yellow-500 font-medium text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+                    </div>
+                    <div class="flex justify-start items-center gap-2">
+                      <button
+                        class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="1.2">
+                          <circle cx="10.07" cy="20.59" r="1.91" />
+                          <circle cx="18.66" cy="20.59" r="1.91" />
+                          <path
+                            d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                          <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                        </svg>
+                      </button>
+                      <button
+                        class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                        Korzinkaga
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-white flex flex-col justify-center rounded-md p-3">
+
+                  <img
+                    src="https://olcha.uz/image/220x220/products/cdn_1/supplier/stores/1/2024-05-24/PICza77c6oC9pwoP6duGBCRYUtZIAYbfSOyPStAJE82gGRCIzkOpevYlTjOB.jpg"
+                    alt="">
+                  <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+                    <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+                    <div class="flex flex-col justify-center items-start">
+                      <span class=" font-medium">11 186 010 сум</span>
+                      <span class="bg-yellow-500 font-medium text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+                    </div>
+                    <div class="flex justify-start items-center gap-2">
+                      <button
+                        class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="1.2">
+                          <circle cx="10.07" cy="20.59" r="1.91" />
+                          <circle cx="18.66" cy="20.59" r="1.91" />
+                          <path
+                            d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                          <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                        </svg>
+                      </button>
+                      <button
+                        class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                        Korzinkaga
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="bg-white flex flex-col justify-center rounded-md p-3">
+
+                  <img
+                    src="https://olcha.uz/image/220x220/products/2022-11-14/apple-watch-series-8-45mm-silver-168582-0.jpeg"
+                    alt="">
+                  <div class="flex flex-col justify-around items-stretch gap-6 py-4">
+                    <p class="font-medium">Samsung Galaxy S24 Ultra <br> 12/256 GB Titanium Gray</p>
+                    <div class="flex flex-col justify-center items-start">
+                      <span class=" font-medium">11 186 010 сум</span>
+                      <span class="bg-yellow-500 font-medium text-center p-2 rounded-lg"> 1 316 000 сум x 12 mec</span>
+                    </div>
+                    <div class="flex justify-start items-center gap-2">
+                      <button
+                        class="border border-black rounded-md p-2 bg-white text-black hover:bg-black hover:text-white hover:border-white transition duration-300 active:scale-95">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="1.2">
+                          <circle cx="10.07" cy="20.59" r="1.91" />
+                          <circle cx="18.66" cy="20.59" r="1.91" />
+                          <path
+                            d="M.52,1.5H3.18a2.87,2.87,0,0,1,2.74,2L9.11,13.91H8.64A2.39,2.39,0,0,0,6.25,16.3h0a2.39,2.39,0,0,0,2.39,2.38h10" />
+                          <polyline points="7.21 5.32 22.48 5.32 22.48 7.23 20.57 13.91 9.11 13.91" />
+                        </svg>
+                      </button>
+                      <button
+                        class="add-to-cart-btn border flex-1  border-red-600 text-red-600 font-medium py-2 rounded-md hover:bg-red-600 hover:text-white transition">
+                        Korzinkaga
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="w-full h-[70px] bg-white">
+    </div>
+    <section class="bg-gray-300">
+      <div class="max-w-7xl mx-auto p-3 pb-9">
+        <div class="flex justify-between items-center pb-8">
+          <h1 class="text-[40px] font-medium">Бренды</h1>
+          <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+        </div>
+        <div class=" flex justify-center gap-4 items-center  flex-col">
+          <div class="flex justify-center items-center  gap-3">
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center items-center  gap-3">
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+            <div class="bg-white rounded-md p-4 flex flex-col w-[400px]">
+              <div class="flex justify-between items-center">
+                <img class="w-[80px]" src="https://olcha.uz/uploads/images/manufacturer/KK/KK/Kh/1667632821.png" alt="">
+                <p><a class=" transition-all hover:text-red-800" href="">посмотреть все ></a></p>
+              </div>
+              <div class="flex justify-center items-center gap-2">
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/HNa7cUNc3ZmusOifaui3ILWGymcH1dQiFqkaKJzagTlqcOUgCs6Q3yr3pwis.png"
+                    alt="">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/VHfLdXIi8WVvhYGxrhdQUVpA2N11hgJEcA4C8uf4sSk4EejpDg1Qhx2lslTF.png">
+                  <p><a class=" transition-all hover:text-red-800" href="">Акустика</a></p>
+                </div>
+                <div class="flex flex-col justify-center items-center ">
+                  <img class="w-[150px]"
+                    src="https://olcha.uz/image/128x128/category/4rZuiDyns6OagIpAvvAsKvSSO2ljbZOcch1r1yhs5CW9uDmWgKdXg5NoaqSX.png">
+                  <p class="text-xs text-gray-600">Очки VR</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="max-w-7xl mx-auto p-3 ">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class=" bg-white rounded-xl overflow-hidden shadow-lg">
+                <img src="https://olcha.uz/uploads/312x184/blogs/images/7OMfE9RSqFYNZRog7GKXsbjv3xabicLhWbHaQRR0.png"
+                  alt="Laptop" class="w-full h-52 object-cover" />
+
+                <div class="p-4">
+                  <h3 class="text-red-600 font-semibold text-lg mb-2">
+                    Как выбрать ноутбук в 2024
+                  </h3>
+
+                  <p class="text-gray-500 text-sm mb-4">
+                    Выбор ноутбука сегодня — это очень сложный процесс,
+                    требующий учета множества факторов.
+                  </p>
+
+                  <div class="flex justify-between items-center text-xs text-gray-400">
+                    <span>29.08.2024 16:47:21</span>
+                    <span class="flex items-center gap-1">
+                      1468
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section>
+          <div class="flex flex-col justify-start gap-4">
+            <h1 class="text-[32px] font-medium">Маркетплейс - Olcha удобный гипермаркет для покупок</h1>
+            <p class="text-[14px]">Комфортную жизнь любого человека и удобный быт невозможно представить без современной
+              техники. Рабочие и личные вопросы - в <a class="text-blue-600" href="">смартфоне</a>, любимые фильмы и
+              сериалы – <br> телевизор, уборка – пылесос, готовка – плита, духовка и множество более мелких, но не менее
+              полезных девайсов. Кроме того, технологии развиваются, а поэтому электроника требует <br> регулярного
+              обновления, хочется испытать новые модели или попросту не хватает мощности имеющихся девайсов. В связи с
+              этим полезно иметь надежное место для покупки бытовой <br> техники. Если Вы пока такового для себя не
+              нашли, мы приглашаем на несколько минут задержаться на нашем сайте. Уверяем, Вы убедитесь, что не зря
+              потратили свое время.</p>
+            <h1 class="text-[32px] font-black">Где покупать технику в Узбекистане?</h1>
+            <p class="text-[14px]">Точек для приобретения электроники в стране немало, но важно, чтобы клиенту подходил
+              ассортимент, цена, общие условия совершения заказа. Что предлагаем мы:</p>
+            <p><a class="text-red-600 transition-all hover:text-red-800" href="">посмотреть на всё</a></p>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section class="bg-gray-200">
+      <div class="max-w-7xl mx-auto p-3 ">
+        <div class="flex justify-center items-center gap-30">
+          <div class="flex flex-col gap-4">
+            <h1 class="font-bold tet-[20px]">Наше мобильное приложение доступно <br> в AppGallery, App store и Google
+              play</h1>
+            <div class="flex flex-wrap gap-2 w-[320px]">
+              <a class="" href="https://apps.apple.com/uz/app/olcha/id1551492785"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/appstore.BZyLL41o.svg" alt=""></a>
+              <a class="" href="https://play.google.com/store/apps/developer?id=Olcha+LLC"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/googleplay.CcPmyygm.svg" alt=""></a>
+              <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/app-gallery.5qhZx5qb.svg" alt=""></a>
+            </div>
+          </div>
+          <a href=""><img src="https://olcha.uz/_nuxt/footer-img.CkueetuY.webp" alt=""></a>
+        </div>
+
+      </div>
+    </section>
+    <div class="w-full bg-gray-700 h-[1px]">
+    </div>
+    <section class="bg-gray-200 pt-10">
+      <div class="max-w-7xl mx-auto p-3 flex flex-col gap-4">
+        <div class="flex justify-between">
+          <div class="flex flex-col justify-between gap-4">
+            <div class="flex justify-center gap-6  items-center ">
+              <div class="">
+                <h2 class="text-3xl font-bold text-red-600">olcha</h2>
+                <div>
+                  <p class="text-sm text-gray-500">Телефон поддержки</p>
+                  <p class="font-semibold text-lg">+998 (71) 202 202 1</p>
+                </div>
+                <div class="text-sm text-gray-600 space-y-2">
+                  <p>📍 Козитарнов, Ташкент</p>
+                  <p>✉️ info@olcha.uz</p>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-semibold text-red-600 mb-4">Информация</h3>
+                <ul class="space-y-2 text-sm text-gray-700">
+                  <li>О компании</li>
+                  <li>Вакансии</li>
+                  <li>Публичная оферта</li>
+                  <li>Возврат и обмен товаров</li>
+                  <li>Условия рассрочки</li>
+                </ul>
+              </div>
+              <div>
+                <ul class="space-y-2 text-sm text-gray-700 mt-8 md:mt-0">
+                  <li>Eco-friendly</li>
+                  <li>Политика обработки персональных данных</li>
+                  <li>Оплата и Доставка Товара</li>
+                  <li>Бонусы и акции</li>
+                  <li>Оферта для продавцов товаров на Olcha.uz</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-4">
+            <div class="flex flex-wrap gap-2 w-[500px] ">
+              <a class="" href="https://apps.apple.com/uz/app/olcha/id1551492785"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/uzumbank.BHyRM-1y.svg" alt=""></a>
+              <a class="" href="https://play.google.com/store/apps/developer?id=Olcha+LLC"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="data:image/svg+xml,%3csvg%20data-v-15cbe975=''%20xmlns='http://www.w3.org/2000/svg'%20width='130'%20height='46'%20fill='%231F3E79'%20class=''%3e%3cpath%20data-v-15cbe975=''%20d='M54.318%2034.482V11.95h9.58c1.485%200%202.843.344%204.073%201.03a7.87%207.87%200%20012.992%202.865c.742%201.202%201.114%202.597%201.114%204.185%200%201.587-.372%203.004-1.114%204.248a7.939%207.939%200%2001-2.96%202.865c-1.23.687-2.6%201.03-4.105%201.03h-4.233v6.309h-5.347zm5.347-10.847h3.628c.636%200%201.21-.14%201.718-.419.51-.279.924-.687%201.242-1.223.318-.536.477-1.18.477-1.931%200-.751-.16-1.395-.477-1.932a3.186%203.186%200%2000-1.273-1.223c-.51-.3-1.072-.45-1.687-.45h-3.628v7.178zm15.039%2010.847V10.985h4.933v23.497h-4.933zm16.725.386c-1.677%200-3.13-.322-4.36-.965-1.21-.666-2.143-1.556-2.801-2.672-.658-1.137-.986-2.393-.986-3.766V17.97h4.932v9.366c0%20.58.138%201.116.414%201.61.276.472.647.858%201.114%201.159.488.278%201.04.418%201.655.418.594%200%201.124-.14%201.59-.418.489-.301.87-.687%201.147-1.16.275-.493.413-1.03.413-1.609V17.97h4.933v9.495c0%201.373-.318%202.629-.955%203.766-.636%201.116-1.56%202.006-2.768%202.672-1.189.643-2.631.965-4.329.965zm11.743-.386v-9.753c0-1.352.307-2.564.923-3.637.636-1.095%201.538-1.953%202.705-2.575%201.167-.623%202.556-.934%204.169-.934.806%200%201.549.097%202.227.29a7.08%207.08%200%20011.846.74%205.47%205.47%200%20011.464%201.095h.064c.424-.43.912-.794%201.464-1.095a7.63%207.63%200%20011.877-.74%208.479%208.479%200%20012.26-.29c1.612%200%203.002.311%204.169.934%201.167.622%202.069%201.48%202.705%202.575.637%201.073.955%202.285.955%203.637v9.753h-4.965V24.89a2.62%202.62%200%2000-.414-1.448%203.027%203.027%200%2000-1.05-1.095%202.814%202.814%200%2000-1.527-.418c-.573%200-1.093.14-1.56.418a3.043%203.043%200%2000-1.05%201.095%202.78%202.78%200%2000-.382%201.448v9.592h-4.933V24.89c0-.537-.138-1.02-.413-1.448a2.966%202.966%200%2000-1.082-1.095%202.82%202.82%200%2000-1.528-.418c-.573%200-1.093.14-1.559.418a3.038%203.038%200%2000-1.051%201.095%202.79%202.79%200%2000-.381%201.448v9.592h-4.933z'%3e%3c/path%3e%3cpath%20data-v-15cbe975=''%20d='M36.857.003H8.62C3.86.003%200%203.907%200%208.722v28.56C0%2042.095%203.86%2046%208.62%2046h28.237c4.76%200%208.62-3.904%208.62-8.719V8.721c0-4.814-3.86-8.718-8.62-8.718z'%20fill='%232792FC'%3e%3c/path%3e%3cmask%20data-v-15cbe975=''%20id='a'%20maskUnits='userSpaceOnUse'%20x='0'%20y='0'%20width='46'%20height='46'%20style='mask-type:%20alpha;'%3e%3cpath%20data-v-15cbe975=''%20d='M36.951%200H8.714C3.954%200%20.094%203.904.094%208.719v28.56c0%204.814%203.86%208.718%208.62%208.718h28.237c4.761%200%208.62-3.904%208.62-8.719V8.718c0-4.814-3.859-8.718-8.62-8.718z'%20fill='%232792FC'%3e%3c/path%3e%3c/mask%3e%3cg%20data-v-15cbe975=''%20mask='url(%23a)'%3e%3cpath%20data-v-15cbe975=''%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M9.046%2022.294C4.93%2030.155%202.274%2039.174.83%2044.873l6.03%201.563c1.394-5.503%203.86-13.785%207.525-20.884%2011.748%206.28%2020.75%204.982%2025.304-.754%204.544-5.725%203.19-15.195-4.988-17.915-5.394-1.795-10.258-.838-14.384%201.792-3.143%202.005-5.805%204.94-8.053%208.221a76.716%2076.716%200%2001-5.244-3.974l-3.93%204.882a82.244%2082.244%200%20005.956%204.491zm8.559-2.136c10.273%205.431%2015.457%202.93%2017.23.697%202.293-2.888%201.284-6.874-2.079-7.993-3.48-1.157-6.425-.58-9.119%201.138-2.143%201.366-4.162%203.488-6.032%206.158z'%20fill='%23E9FFF2'%3e%3c/path%3e%3c/g%3e%3c/svg%3e"
+                  alt=""></a>
+              <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/click.ByhH4ulA.svg" alt=""></a>
+              <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/payme.DLp2GdHd.svg" alt=""></a>
+              <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/humo-bg.B29viszN.svg" alt=""></a>
+              <a class="" href="https://appgallery.huawei.com/app/C105125705"><img
+                  class="bg-white rounded-md p-2 w-[150px] h-[50px] hover:bg-slate-200 transition-all"
+                  src="https://olcha.uz/_nuxt/paynet.C8TMfSoa.svg" alt=""></a>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div
+            class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between text-sm text-gray-500 gap-2">
+            <span>© 2017-2026. ООО "Olcha store"</span>
+            <span>Публичная оферта</span>
+            <span>Политика конфиденциальности</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./kor.js"></script>
+  <script src="./sev.js"></script>
+  <script src="./script.js"></script>
+  <script src="./bot.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+  <script>
+    const swipeSwiper = new Swiper(".mySwipe", {
+      slidesPerView: 6,
+      spaceBetween: 20,
+      loop: true,
+
+      navigation: {
+        nextEl: ".swipe-next",
+        prevEl: ".swipe-prev",
+      },
+
+      breakpoints: {
+        0: {
+          slidesPerView: 2,
+        },
+        640: {
+          slidesPerView: 4,
+        },
+        1024: {
+          slidesPerView: 6,
+        },
+      },
+    })
+
+    function getDirection() {
+      var windowWidth = window.innerWidth;
+      var direction = window.innerWidth <= 760 ? 'vertical' : 'horizontal';
+
+      return direction;
+    }
+  </script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 3,
+      spaceBetween: 30,
+      freeMode: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+    });
+  </script>
+</body>
+
+
+</html>

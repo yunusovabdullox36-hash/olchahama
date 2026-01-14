@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./style.css">
+  <title>Olcha.taqoslash</title>
+</head>
+
+<body class="bg-white text-black">
+  <header>
+    <nav class="bg-red-600 ">
+      <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16 text-white text-sm">
+
+        <div class="flex items-center gap-3">
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            0% Muddatli to'lov
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Chegirmalar
+          </button>
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            Yutuqli o'yinlar
+          </button>
+          <a href="#" class="hover:underline">
+            Sayt xaritasi
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <span class="font-semibold text-sm">+998 (71) 202 202 1</span>
+
+          <button class="border-2 border-white rounded-lg px-3 py-1 hover:bg-white hover:text-red-600 transition">
+            olcha da soting
+          </button>
+
+          <div class="flex gap-2 border-l border-r px-3 text-sm">
+            <button class="hover:underline">Ўз</button>
+            <button class="hover:underline">Oz</button>
+            <button class="hover:underline">Рус</button>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+    <nav id="mainNav" class=" bg-white"> 
+      <nav class=" mt-4 mb-4 max-w-7xl mx-auto px-4 relatives ">
+        <div class="flex items-center justify-between">
+  
+          <div class="flex items-center gap-[20px] ">
+            <a href="./index.html">
+              <img class="w-[130px] transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer"
+                src="https://olcha.uz/_nuxt/plus.lRzD4Jf7.png" alt="Olcha logo">
+            </a>
+  
+            <button id="catalogBtn"
+              class="catalog-btn border-2 rounded-lg p-2 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+              <img id="arrow" class="w-[104px] transition-transform duration-300"
+                src="./img.imoil/Screenshot 2025-12-28 122737.png" alt="Katalog">
+            </button>
+  
+  
+          </div>
+  
+          <button class="flex items-center bg-gray-100 w-[680px] h-[50px] rounded-lg">
+            <input id="ssearchgyol" class="ml-4 flex-1 text-sm bg-transparent outline-none"
+              placeholder="Katalog bo‘yicha qidirish" type="text" />
+            <div
+              class="transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+              <img class="w-[26px] h-[26px]" src="./img.imoil/search (1).png" alt="Search">
+            </div>
+          </button>
+          <div id="searchnieshigi"
+            class="poiskcha hidden absolute top-0  left-0 z-50 mx-auto w-[100%] h-[5000px] bg-white overflow-hidden">
+            <div class=" max-w-7xl mx-auto p-4  justify-center items-center text-[30px] flex flex-col ">
+              <div class="flex justify-center items-center border-b border-gray-500 w-[990px] ">
+                <input class=" w-[990px] p-6  outline-none focus:outline-none focus:ring-0 " type="text"
+                  placeholder="    Поиск..." id="">
+                <div class="flex justify-center items-center gap-2">
+                  <button>
+                    <div
+                      class="transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer mr-2 bg-red-600 w-[56px] h-[40px] rounded-md flex items-center justify-center">
+                      <img class="w-[26px] h-[26px]" src="./img.imoil/search (1).png" alt="Search">
+                    </div>
+                  </button>
+                  <img id="ikscha"
+                    class="w-[30px] transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer"
+                    src="./abu70.img/close.png" alt="">
+                </div>
+              </div>
+              <h1 class="flex justify-start mr-[700px] pt-8 font-medium  text-[30px]">Популярные товары</h1>
+              <div id="poiskdagicardlar" class=" flex flex-wrap justify-center items-center gap-4 pt-6">
+                <div id="poiskdagicardlar" class="flex justify-center items-center gap-4">
+                </div>
+              </div>
+            </div>
+          </div>
+  
+          <div class="flex gap-5 text-xs">
+            <div class="flex items-center justify-center gap-3">
+              <a href="./urish,yoqalashish.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/stats.png" alt="">
+                <span>Taqqoslash</span>
+              </a>
+  
+              <a href="./sevimlilar.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/heart-svgrepo-com.svg" alt="">
+                <span>Sevimlilar</span>
+              </a>
+  
+              <a href="./korzinka.html"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/cart-shopping-svgrepo-com.svg" alt="">
+                <span>Savatcha</span>
+              </a>
+  
+              <a href="#" id="openAuth"
+                class="flex flex-col items-center gap-1 transition-transform duration-200 hover:scale-110 hover:brightness-125 cursor-pointer">
+                <img class="w-[22px] h-[22px]" src="./img.imoil/user-alt-1-svgrepo-com.svg" alt="" />
+                <span>Kirish</span>
+              </a>
+  
+            </div>
+            <div class="modal-overlay" id="authModal">
+              <div class="auth-wrapper">
+                <span class="close-modal" id="closeAuth"></span>
+                <div class="background-shape"></div>
+                <div class="secondary-shape"></div>
+                <div class="credentials-panel signin">
+                  <button type="button" class="login-btn">Login</button>
+                  <form>
+                    <div class="field-wrapper slide-element">
+                      <input type="text" required />
+                      <label>Your Number</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+                   <button type="button" class="send-code-btn">Telegramga kod yuborish</button>
+                    <div class="field-wrapper slide-element">
+                      <input type="password" required />
+                      <label>Password</label>
+                      <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <button type="button" class="submit-button slide-element">Login</button>
+                    <div class="switch-link slide-element">
+                      <p>
+                        Don't have an account?<br>
+                        <a href="#" class="register-trigger">Sign Up</a>
+                      </p>
+                    </div>
+                  </form>
+                </div>
+                <div class="credentials-panel signup">
+                  <h2 class="slide-element">Register</h2>
+  
+                  <form>
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="reguser" required />
+                      <label>Username</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+  
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="regusername" required />
+                      <label>Surname</label>
+                      <i class="fa-solid fa-user"></i>
+                    </div>
+  
+                    <div class="field-wrapper slide-element">
+                      <input type="text" class="regnumber" required />
+                      <label>Your Number</label>
+                      <i class="fa-solid fa-phone"></i>
+                    </div>
+  
+                    <button type="button" class="submit-button slide-element">Register</button>
+  
+                    <div class="switch-link slide-element">
+                      <p>
+                        Already have an account?<br>
+                        <a href="#" class="login-trigger">Sign In</a>
+                      </p>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+      </nav>
+    </nav>
+    
+  </header>
+  <section id="catalogPanel" class="catalog hidden ">
+    <div class="catalog-inner !h-[1000px]">
+      <div class="catalog-left flex justify-center ">
+        <div>
+          <button id="marketToggle" class="market-btn text-red-600 flex justify-center items-center gap-6">
+            <span class="market-title">
+              <img src="https://olcha.uz/eco-products/eco-products-logo.svg" class="w-6 h-6" />
+              Olcha Market
+            </span>
+          </button>
+          <ul id="marketList" class="market-list hidden">
+            <li>
+              <img src="https://olcha.uz/eco-products/nasiya-logo.svg" />
+              Olcha Nasiya
+            </li>
+            <li>
+              <img src="https://olcha.uz/eco-products/invest-logo.svg" />
+              Olcha Invest
+            </li>
+            <li>
+              <img src="https://olcha.uz/eco-products/pay-logo.svg" />
+              Olcha ERP
+            </li>
+            <li>
+              <img class="w-[40px]" src="https://olcha.uz/eco-products/b2b-logo.svg" alt="">
+              olcha b2b
+            </li>
+          </ul>
+          <ul class="category-list flex flex-col gap-2">
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Noutbuklar">Noutbuklar</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Smartfonlar">Smartfonlar</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Maishiy">Maishiy texnika</li>
+            <li class="category-item cursor-pointer p-2 hover:bg-gray-200" data-target="Sport">Sport tovarlari</li>
+          </ul>
+        </div>
+
+        <!-- O'ng panel -->
+        <div class="absolute left-[30%] w-[300px]">
+          <div id="Noutbuklar" class="relative catalog-right hidden  gap-4">
+            <div class="col">
+              <h4>Noutbuklar</h4>
+              <p>Apple</p>
+              <p>Lenovo</p>
+              <p>Asus</p>
+              <p>Acer</p>
+            </div>
+            <div class="col">
+              <h4>Komponentlar</h4>
+              <p>SSD</p>
+              <p>HDD</p>
+              <p>RAM</p>
+            </div>
+            <div class="col">
+              <h4>Aksessuarlar</h4>
+              <p>Sichqoncha</p>
+              <p>Klaviatura</p>
+            </div>
+          </div>
+          <div id="Smartfonlar" class=" relative catalog-right hidden  gap-4">
+            <div class="col">
+              <h4>Smartfonlar</h4>
+              <p>Samsung</p>
+              <p>Apple</p>
+              <p>Xiaomi</p>
+            </div>
+            <div class="col">
+              <h4>Smartfonlar</h4>
+              <p>Samsung</p>
+              <p>Apple</p>
+              <p>Huawei</p>
+              <p>Honor</p>
+              <p>Xiaomi</p>
+              <p>Novey</p>
+              <p>Tecno</p>
+              <p>Redmi</p>
+              <p>Tecno Mobile</p>
+            </div>
+            <div class="col">
+              <h4>Smartfon va gadjet aksessuarlari</h4>
+              <p>Power bank</p>
+              <p>Naushniklar</p>
+              <p>Kabel</p>
+              <p>Qopqoq va himoya shishalari</p>
+              <p>Zaryadlovchi qurilmalar</p>
+              <p>Xotira kartalari</p>
+              <p>Spiker</p>
+              <p>Selfie tayoq</p>
+              <p>Boshqa aksessuarlar va gadjetlar</p>
+              <p>Telefon va gadjetlar uchun batareya va akkumulyatorlar</p>
+              <p>Smartfon va planshetlar uchun stol usti tutqichlari</p>
+            </div>
+          </div>
+          <div id="Maishiy" class="relative catalog-right hidden gap-4  flex-wrap">
+
+            <div class="col">
+              <h4>Стиральные машины</h4>
+              <p>Samsung</p>
+              <p>LG</p>
+              <p>Avalon</p>
+              <p>Shivaki</p>
+              <p>Ziffler</p>
+              <p>Immer</p>
+              <p>Artel</p>
+              <p>Beko</p>
+              <p>Premier</p>
+              <p>Rulls</p>
+              <p>Moonx</p>
+              <p>Hisense</p>
+              <p>Midea</p>
+              <p>TCL</p>
+              <p>Candy</p>
+              <p>Loretto</p>
+              <p>Daewoo</p>
+            </div>
+
+            <div class="col">
+              <h4>Пылесосы для дома</h4>
+              <p>Samsung</p>
+              <p>Artel</p>
+              <p>LG</p>
+              <p>Xiaomi</p>
+              <p>Shivaki</p>
+              <p>Dyson</p>
+              <p>Panasonic</p>
+              <p>Deerma</p>
+              <p>Ardesto</p>
+              <p>Roborock</p>
+              <p>Philips</p>
+              <p>Dreame</p>
+              <p>Bissell</p>
+              <p>Loretto</p>
+              <p>Karcher</p>
+              <p>Ziffler</p>
+              <p>Rulls</p>
+              <p>Premier</p>
+            </div>
+
+            <div class="col">
+              <h4>Климатическая техника</h4>
+              <p>Увлажнители воздуха</p>
+              <p>Кондиционеры и сплит-системы</p>
+              <p>Обогреватели и камины</p>
+              <p>Вентиляторы для дома</p>
+              <p>Очистители воздуха для дома</p>
+              <p>Тепловентиляторы для дома</p>
+              <p>Ароматизаторы и Диффузоры</p>
+            </div>
+
+            <div class="col">
+              <h4>Техника для ухода за одеждой</h4>
+              <p>Утюги для дома</p>
+              <p>Отпариватели для одежды</p>
+              <p>Парогенераторы для одежды</p>
+              <p>Швейное оборудование</p>
+              <p>Швейные машинки</p>
+              <p>Оверлок</p>
+              <p>Распошивальные машины</p>
+            </div>
+
+            <div class="col">
+              <h4>Минимойки и водонагреватели</h4>
+              <p>Минимойки для дома</p>
+              <p>Водяные напорные насосы</p>
+              <p>Пароочистители</p>
+              <p>Пылесосы</p>
+              <p>Аппараты высокого давления</p>
+              <p>Паровые утюги</p>
+              <p>Водонагреватели</p>
+              <p>Shivaki</p>
+              <p>EcoPower</p>
+              <p>Bestherm</p>
+              <p>Rulls</p>
+              <p>Ziffler</p>
+            </div>
+
+            <div class="col">
+              <h4>Витринный холодильник</h4>
+              <p>Ugur</p>
+              <p>Artel</p>
+              <p>Shivaki</p>
+              <p>Hisense</p>
+              <p>Haier</p>
+              <p>Immer</p>
+              <p>LVNI</p>
+              <p>Ziffler</p>
+              <p>Rulls</p>
+            </div>
+
+            <div class="col">
+              <h4>Аксессуары для бытовой техники</h4>
+              <p>Xiaomi</p>
+              <p>Philips</p>
+              <p>LIFAair</p>
+              <p>Кулер воды</p>
+              <p>Rulls</p>
+              <p>Immer</p>
+              <p>Hisense</p>
+              <p>Lamo</p>
+              <p>Ziffler</p>
+              <p>Premier</p>
+            </div>
+
+          </div>
+          <div id="Sport" class="relative catalog-right hidden gap-4  flex-wrap">
+
+            <div class="col">
+              <h4>Спорт и развлечения</h4>
+              <p>Велосипеды и скутеры</p>
+              <p>Роликовые коньки, скейты и самокаты</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для футбола</h4>
+              <p>Футбольная форма</p>
+              <p>Футбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для баскетбола</h4>
+              <p>Баскетбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для тенниса</h4>
+              <p>PowerGym</p>
+              <p>Loki</p>
+              <p>Grand fitness</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для единоборств</h4>
+              <p>PowerGym</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для плавания</h4>
+              <p>Оборудование для спорта</p>
+              <p>Гантели</p>
+              <p>Беговые дорожки</p>
+              <p>Велотренажеры</p>
+              <p>Скамьи</p>
+              <p>Силовые тренажеры</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивное питание</h4>
+              <p>Аминокислоты</p>
+              <p>БЦАА</p>
+              <p>Витамины и минералы</p>
+              <p>Гейнеры</p>
+              <p>Для суставов и связок</p>
+              <p>Жиросжигатели</p>
+              <p>Креатин</p>
+              <p>Повышение тестостерона</p>
+              <p>Протеины</p>
+              <p>Энергетики</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивные аксессуары</h4>
+              <p>Sportovar.uz</p>
+              <p>PowerGym</p>
+              <p>Rizesport</p>
+              <p>General Fitness</p>
+              <p>Vesena</p>
+              <p>Speedo</p>
+              <p>Xiaomi</p>
+            </div>
+
+            <div class="col">
+              <h4>Всё для волейбола</h4>
+              <p>Волейбольные мячи</p>
+            </div>
+
+            <div class="col">
+              <h4>Настольные игры</h4>
+              <p>Шахматы</p>
+              <p>Аксессуары для настольных игр</p>
+            </div>
+
+            <div class="col">
+              <h4>Спортивные игры и фитнес</h4>
+              <p>Фитнес и бодибилдинг</p>
+            </div>
+
+            <div class="col">
+              <h4>Охота и рыбалка</h4>
+              <p>Удочки для рыбалки</p>
+              <p>Аксессуары для рыбалки</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+<script src="./script.js"></script>
+</body>
+
+
+</html>

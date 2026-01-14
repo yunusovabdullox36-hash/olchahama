@@ -1,0 +1,10 @@
+{
+	"users": [
+		{
+			"id": 1,
+			"isim": "Ali",
+			"familya": "Valiyev",
+			"nomer": "998901234567"
+		}
+	]
+}
